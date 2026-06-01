@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="src/Gateway/Gateway.csproj" />
+  <Project Path="src/OrderService/OrderService.csproj" />
+  <Project Path="src/ProductService/ProductService.csproj" />
+</Solution>
